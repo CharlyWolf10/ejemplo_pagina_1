@@ -92,6 +92,7 @@ document.addEventListener('DOMContentLoaded', () => {
         window.open(url, '_blank');
     }
 
+    const formEmpresa = document.getElementById('formEmpresa');
     if (formEmpresa) {
         formEmpresa.addEventListener('submit', (e) => {
             e.preventDefault();
@@ -109,6 +110,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    const formStartup = document.getElementById('formStartup');
     if (formStartup) {
         formStartup.addEventListener('submit', (e) => {
             e.preventDefault();
