@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="img/vectorlabletras.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VectorLab | Agencia Digital y Visual</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Outfit:wght@500;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- SweetAlert2 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+
+<body>
+  <!-- Matrix Code Background Canvas -->
+  <canvas id="code-bg"></canvas>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar navbar-expand-lg vl-navbar fixed-top py-3">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <img src="img/lobo.png" alt="VectorLab Icon" class="vector-logo-nav" />
+        <img src="img/vectorlabletras.png" alt="VectorLab" style="height: 24px; object-fit: contain;" />
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#vlNavbar">
+        <span style="color: white;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </span>
+      </button>
+      <div class="collapse navbar-collapse" id="vlNavbar">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-3">
+          <li class="nav-item">
+            <a class="nav-link nav-link-vl" href="#servicios">Servicios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-link-vl" href="#portafolio">Portafolio</a>
+          </li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-neon-blue" style="padding: 8px 20px;" href="#contacto">Hagamos Equipo</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO ================= -->
+  <section id="hero" class="hero-section">
+    <div class="ambient-glow glow-blue hero-blob-1"></div>
+    <div class="ambient-glow glow-orange hero-blob-2"></div>
+
+    <div class="container position-relative z-1">
+      <div class="row align-items-center justify-content-between gy-5">
+        <div class="col-lg-6">
+          <div class="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill mb-4"
+            style="border: 1px solid rgba(0,229,255,0.3); background: rgba(0,229,255,0.05);">
+            <span class="spinner-grow spinner-grow-sm text-neon-blue" role="status"
+              style="width: 8px; height: 8px;"></span>
+            <span class="text-neon-blue font-heading"
+              style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase;">Agencia Digital & IA</span>
+          </div>
+
+          <h1 class="display-3 font-heading mb-4 text-white">
+            Diseñamos el <br />futuro <span class="text-neon-blue">Digital</span> y <span
+              class="text-neon-orange">Visual</span>
+          </h1>
+
+          <p class="fs-5 text-secondary-vl mb-5" style="max-width: 540px; line-height: 1.6;">
+            Fusionamos la creatividad del diseño gráfico con el poder del código puro. Creamos experiencias web de alto
+            impacto potenciadas por Inteligencia Artificial. Utilizamos las herramientas líderes de diseño (Corel Draw,
+            Illustrator, Photoshop) para crear una identidad visual irresistible para tu marca.
+          </p>
+
+          <div class="d-flex flex-wrap gap-3 mb-5">
+            <a href="#contacto" class="btn btn-neon-blue">Cotizar Proyecto</a>
+            <a href="#portafolio" class="btn btn-neon-orange">Ver Portafolio</a>
+          </div>
+
+          <div class="d-flex flex-wrap gap-2">
+            <span class="tech-pill"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg> Código a Medida</span>
+            <span class="tech-pill"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+              </svg> IA</span>
+            <span class="tech-pill"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 8v4l3 3"></path>
+              </svg> Corel Draw & Adobe CC</span>
+          </div>
+        </div>
+
+        <div class="col-lg-6 text-center">
+          <div class="code-window-wrapper">
+
+            <div class="web-window">
+              <div class="window-header">
+                <div class="dots"><span></span><span></span><span></span></div>
+                <div class="url-bar">vectorlab.com</div>
+              </div>
+              <div class="web-content text-center" style="padding-top: 25px;">
+                <img src="img/vectorlabletras.png" alt="VectorLab"
+                  style="width: 130px; margin-bottom: 15px; filter: drop-shadow(0 0 10px rgba(0, 229, 255, 0.4));" />
+                <div style="height: 35px; background: rgba(0, 229, 255, 0.1); border-radius: 8px; margin: 0 20px 10px;">
+                </div>
+                <div style="height: 25px; background: rgba(255, 255, 255, 0.05); border-radius: 8px; margin: 0 20px;">
+                </div>
+              </div>
+            </div>
+
+            <div class="code-window text-start">
+              <div class="window-header">
+                <div class="dots"><span></span><span></span><span></span></div>
+                <div class="file-name">~/vectorlab/index.js</div>
+              </div>
+              <div class="code-content">
+                <span class="keyword">const</span> <span class="variable">vectorlab</span> <span
+                  class="operator">=</span> {<br />
+                &nbsp;&nbsp;<span class="property">motto</span>: <span class="string">"¡Diseñamos el futuro
+                  digital!"</span>,<br />
+                &nbsp;&nbsp;<span class="property">goal</span>: <span class="string">"Código puro y
+                  creatividad"</span>,<br />
+                &nbsp;&nbsp;<span class="property">team</span>: <span class="string">"Calidad y alto
+                  impacto"</span><br />
+                };<br /><br />
+                <span class="variable">vectorlab</span>.<span class="method">execute</span>();
+              </div>
+              <div class="window-footer d-flex justify-content-between">
+                <span>NORMAL</span>
+                <span>UTF-8 &nbsp; JavaScript</span>
+              </div>
+            </div>
+
+            <div class="floating-badge text-start">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <div>
+                <span class="badge-title">CALIDAD</span>
+                <span class="badge-subtitle">Excepcional</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICIOS ================= -->
+  <section id="servicios" class="py-5 position-relative">
+    <div class="container py-5">
+      <div class="text-center mb-5 pb-3">
+        <h2 class="display-3 font-heading fw-bold">Soluciones de <span class="text-neon-blue">Alto Nivel</span></h2>
+        <p class="text-secondary-vl fs-4 mt-3 mb-2">Desde la identidad visual hasta la infraestructura de software.</p>
+        <p class="text-neon-blue fs-5 fw-bold" style="text-shadow: 0 0 10px rgba(0,229,255,0.2);">
+          Diseñamos y desarrollamos todo a la medida, de acuerdo a las necesidades y presupuesto de tu proyecto.
+        </p>
+      </div>
+
+      <p class="d-block d-md-none text-neon-blue fw-bold mb-3 text-end pe-3" style="font-size: 14px; animation: pulse 2s infinite;">👉 Desliza para ver más</p>
+
+      <div class="row g-5 scrolling-wrapper-mobile">
+        <div class="col-md-4 card-container-mobile">
+          <div class="card-service card-service-web p-5 h-100" style="cursor: pointer;">
+            <div class="icon-box-blue position-relative z-1 mb-4" style="width: 60px; height: 60px; font-size: 28px;">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="3" y1="9" x2="21" y2="9"></line>
+                <line x1="9" y1="21" x2="9" y2="9"></line>
+              </svg>
+            </div>
+            <h3 class="font-heading mb-4 position-relative z-1 fs-2">Diseño Web (Code)</h3>
+            <p class="text-secondary-vl position-relative z-1 d-none d-md-block" style="font-size: 22px; line-height: 1.6;">
+              Maquetación y programación de páginas web a través de código. Creamos landing pages, tiendas y portales
+              interactivos apoyados con Inteligencia Artificial para una mayor rapidez.
+            </p>
+            <p class="mt-3 text-neon-blue fw-bold position-relative z-1" style="font-size: 14px;">👆 Clic aquí para más
+              información</p>
+          </div>
+        </div>
+        <div class="col-md-4 card-container-mobile">
+          <div class="card-service card-service-design p-5 h-100"
+            style="border-color: rgba(58,134,255,0.3); cursor: pointer;">
+
+            <div class="brand-logo-bg-container">
+              <div class="brand-logo-badge"
+                style="background: #001E36; color: #31A8FF; border: 3px solid #31A8FF; width: 130px; height: 130px; font-size: 50px;">
+                Ps</div>
+              <div class="brand-logo-badge"
+                style="background: #330000; color: #FF9A00; border: 3px solid #FF9A00; width: 130px; height: 130px; font-size: 50px;">
+                Ai</div>
+              <div class="brand-logo-badge"
+                style="background: linear-gradient(45deg, #00C4CC, #7D2AE8); color: white; width: 130px; height: 130px; font-size: 65px; font-style: italic; letter-spacing: -2px;">
+                C</div>
+              <div class="brand-logo-badge"
+                style="background: #000; color: #00FF00; border: 3px solid #00FF00; width: 130px; height: 130px; font-size: 32px; border-radius: 50%;">
+                Corel</div>
+            </div>
+
+            <div class="icon-box-orange position-relative z-1 mb-4" style="width: 60px; height: 60px; font-size: 28px;">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+              </svg>
+            </div>
+
+            <h3 class="font-heading mb-4 position-relative z-1 fs-2">Logotipos e Imagen Corporativa</h3>
+            <p class="text-secondary-vl position-relative z-1 d-none d-md-block" style="font-size: 22px; line-height: 1.6;">
+              Diseñamos la imagen de tu empresa, creación de logotipos, branding y material publicitario utilizando
+              herramientas líderes como Corel Draw, Illustrator y Photoshop.
+            </p>
+            <p class="mt-3 text-neon-orange fw-bold position-relative z-1" style="font-size: 14px;">👆 Clic aquí para
+              más información</p>
+          </div>
+        </div>
+        <div class="col-md-4 card-container-mobile">
+          <div class="card-service card-service-ai p-5 h-100" style="cursor: pointer;">
+            <div class="icon-box-blue position-relative z-1 mb-4" style="width: 60px; height: 60px; font-size: 28px;">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                </path>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+              </svg>
+            </div>
+            <h3 class="font-heading mb-4 position-relative z-1 fs-2">Soluciones a Medida</h3>
+            <p class="text-secondary-vl position-relative z-1 d-none d-md-block" style="font-size: 22px; line-height: 1.6;">
+              Desarrollamos cada proyecto de forma personalizada. Hacemos todo a tu medida y conforme a las necesidades
+              específicas de tu negocio.
+            </p>
+            <p class="mt-3 text-neon-blue fw-bold position-relative z-1" style="font-size: 14px;">👆 Clic aquí para más
+              información</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PORTAFOLIO / GALERIA ================= -->
+  <section id="portafolio" class="py-5 position-relative">
+      <div class="container py-5">
+        <div class="row mb-5">
+          <div class="col-md-8">
+            <h2 class="display-4 font-heading mb-3">Nuestros <span class="text-neon-blue">Servicios</span></h2>
+            <p class="text-secondary-vl" style="font-size: 1.2rem;">
+              Descubre todo lo que podemos hacer por tu marca o proyecto.
+            </p>
+          </div>
+        </div>
+        
+        <p class="d-block d-md-none text-neon-blue fw-bold mb-3 text-end pe-3" style="font-size: 14px; animation: pulse 2s infinite;">👉 Desliza para ver más</p>
+
+        <div class="bento-grid">
+
+        <a href="#portafolio" class="bento-item span-2 row-span-2 item-bento-web">
+          <div class="bento-bg-image" style="background-image: url('img/ecommerce.png');"></div>
+          <div class="bento-overlay"></div>
+          <div class="bento-content">
+            <span class="badge bg-dark border border-secondary mb-3 px-3 py-2 font-heading"
+              style="color: var(--vl-neon-blue);">Desarrollo Web</span>
+            <h3 class="text-white font-heading">Desarrollo de Páginas Web (Landing Page)</h3>
+            <p class="text-secondary-vl m-0 mb-3 d-none d-md-block" style="font-size: 14px;">Desarrollo de páginas web personalizadas.
+              Creadas con HTML y CSS puro para el mejor rendimiento.</p>
+            <span class="text-neon-blue fw-bold" style="font-size: 13px;">👆 Clic aquí para detalles</span>
+          </div>
+        </a>
+
+        <a href="#portafolio" class="bento-item item-bento-design">
+          <div class="bento-bg-image" style="background-image: url('img/branding.jpg');"></div>
+          <div class="bento-overlay"></div>
+          <div class="bento-content">
+            <span class="badge bg-dark border border-secondary mb-2 px-2 font-heading"
+              style="color: var(--vl-neon-orange);">Identidad Visual</span>
+            <h4 class="text-white font-heading">Diseño Institucional</h4>
+            <p class="text-secondary-vl m-0 mb-2 d-none d-md-block" style="font-size: 14px;">Diseño de logotipo y rediseño corporativo.
+            </p>
+            <span class="text-neon-orange fw-bold" style="font-size: 12px;">👆 Clic aquí para detalles</span>
+          </div>
+        </a>
+
+        <a href="#portafolio" class="bento-item row-span-2 item-bento-print">
+          <div class="bento-bg-image" style="background-image: url('img/print_design.png');"></div>
+          <div class="bento-overlay"></div>
+          <div class="bento-content">
+            <span class="badge bg-dark border border-secondary mb-2 px-2 font-heading"
+              style="color: var(--vl-neon-blue);">Diseño Gráfico</span>
+            <h4 class="text-white font-heading">Diseño para Imprenta</h4>
+            <p class="text-secondary-vl m-0 mb-2 d-none d-md-block" style="font-size: 14px;">Material corporativo, tarjetas de
+              presentación, flyers y papelería en alta calidad.</p>
+            <span class="text-neon-blue fw-bold" style="font-size: 12px;">👆 Clic aquí para detalles</span>
+          </div>
+        </a>
+
+        <a href="#portafolio" class="bento-item item-bento-maintenance">
+          <div class="bento-bg-image" style="background-image: url('img/mantenimiento.jpg');"></div>
+          <div class="bento-overlay"></div>
+          <div class="bento-content">
+            <span class="badge bg-dark border border-secondary mb-2 px-2 font-heading"
+              style="color: var(--vl-neon-blue);">Soporte</span>
+            <h4 class="text-white font-heading">Mantenimiento Web</h4>
+            <p class="text-secondary-vl m-0 mb-2 d-none d-md-block" style="font-size: 14px;">Asesoría y actualización de servidores
+              veloces.</p>
+            <span class="text-neon-blue fw-bold" style="font-size: 12px;">👆 Clic aquí para detalles</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACTO ================= -->
+  <section id="contacto" class="py-5 position-relative">
+    <div class="ambient-glow glow-orange" style="bottom: 0; left: -10%; width: 40vw; height: 40vw;"></div>
+    <div class="container py-5 position-relative z-1">
+      <div class="row gy-5">
+        <div class="col-lg-5 col-xl-6 pe-lg-5">
+          <h2 class="display-5 font-heading mb-4 text-white">
+            ¿Empresa o <br />
+            <span id="tab-title" class="transition-color"
+              style="color: var(--vl-neon-blue); text-shadow: 0 0 10px rgba(0,229,255,0.4);">Empresa</span>?<br />
+            Hagamos equipo.
+          </h2>
+          <p class="text-secondary-vl fs-6 mb-5" style="max-width: 380px;">
+            Cuéntanos qué quieres diseñar o construir. Respondemos en menos de 24 horas hábiles.
+          </p>
+          <div class="d-flex flex-column gap-3">
+            <a href="mailto:f0180003@gmail.com"
+              class="d-flex align-items-center gap-3 font-heading fw-bold text-decoration-none text-secondary-vl">
+              <span class="d-flex align-items-center justify-content-center rounded-3 bg-dark border border-secondary"
+                style="width: 42px; height: 42px; color: var(--vl-neon-blue);">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </span>
+              f0180003@gmail.com
+            </a>
+            <a href="https://wa.me/522215714508" target="_blank" rel="noreferrer"
+              class="d-flex align-items-center gap-3 font-heading fw-bold text-decoration-none text-secondary-vl">
+              <span class="d-flex align-items-center justify-content-center rounded-3 bg-dark border border-secondary"
+                style="width: 42px; height: 42px; color: var(--vl-neon-orange);">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                  </path>
+                </svg>
+              </span>
+              2215 714 508
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-7 col-xl-6">
+          <div class="card-glass p-3 p-md-4">
+
+            <div class="mb-4 text-center">
+              <button id="btn-toggle-form" class="btn btn-neon-blue rounded-pill d-block d-md-none">Cotiza tu proyecto</button>
+              <h3 class="font-heading m-0 d-none d-md-block" style="color: var(--vl-neon-blue); text-shadow: 0 0 10px rgba(58,134,255,0.4);">Cotiza tu proyecto</h3>
+            </div>
+
+            <div id="mobile-form-container" class="d-none d-md-block">
+              <form id="formEmpresa" class="form-pane active">
+                <div class="row g-3">
+                  <div class="col-sm-6">
+                    <label class="vl-label">Empresa o Proyecto</label>
+                    <input type="text" name="empresaNombre" class="vl-input" placeholder="Nombre de tu empresa o proyecto" required />
+                  </div>
+                  <div class="col-sm-6">
+                    <label class="vl-label">Tu Nombre</label>
+                    <input type="text" name="empresaRepresentante" class="vl-input" placeholder="Nombre completo" required />
+                  </div>
+                  <div class="col-12">
+                    <label class="vl-label">Correo Electrónico</label>
+                    <input type="email" name="empresaCorreo" class="vl-input" placeholder="correo@ejemplo.com" required />
+                  </div>
+                  <div class="col-12">
+                    <label class="vl-label">Servicio Requerido</label>
+                    <select name="empresaServicio" class="vl-input" required>
+                      <option value="">Selecciona una opción</option>
+                      <option value="Diseño Web / Landing Page">Diseño Web / Landing Page</option>
+                      <option value="Identidad Corporativa / Branding">Identidad Corporativa / Branding</option>
+                      <option value="Generación de Recursos con IA">Generación de Recursos con IA</option>
+                      <option value="Otro">Otro servicio</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <textarea name="empresaDetalles" class="vl-input" rows="3" placeholder="Cuéntanos brevemente qué necesitas..."></textarea>
+                  </div>
+                </div>
+                <button type="submit" class="btn-neon-blue w-100 mt-3">
+                  Solicitar Cotización
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="py-5" style="background: #050508; border-top: 1px solid var(--vl-border);">
+    <div class="container">
+      <div class="row gy-4 mb-4">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="img/lobo.png" alt="VectorLab Icon" class="vector-logo-footer" />
+            <img src="img/vectorlabletras.png" alt="VectorLab" style="height: 24px; object-fit: contain;" />
+          </div>
+          <p class="text-secondary-vl" style="font-size: 14px;">
+            Agencia de diseño gráfico y desarrollo web. Combinamos el código y las mejores herramientas creativas
+            (Corel, Adobe, IA) para destacar tu marca.
+          </p>
+        </div>
+        <div class="col-lg-2 offset-lg-2">
+          <h6 class="text-white font-heading text-uppercase mb-3">Agencia</h6>
+          <ul class="list-unstyled d-flex flex-column gap-2 text-secondary-vl">
+            <li><a href="#servicios" class="text-decoration-none text-secondary-vl">Servicios</a></li>
+            <li><a href="#portafolio" class="text-decoration-none text-secondary-vl">Portafolio</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2">
+          <h6 class="text-white font-heading text-uppercase mb-3">Soporte</h6>
+          <ul class="list-unstyled d-flex flex-column gap-2 text-secondary-vl">
+            <li><a href="#contacto" class="text-decoration-none text-secondary-vl">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="text-center pt-4 border-top border-secondary text-secondary-vl"
+        style="font-size: 13px; border-color: rgba(255,255,255,0.05) !important;">
+        &copy; 2026 VectorLab Design Agency. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <!-- Main JS -->
+  <script src="js/main.js"></script>
+</body>
+
+</html>
