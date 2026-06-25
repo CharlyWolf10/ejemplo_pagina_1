@@ -26,7 +26,8 @@
 </head>
 
 <body>
-  <!-- Matrix Code Background Canvas -->
+  <!-- ================= FONDO ANIMADO ================= -->
+  <!-- Este <canvas> es el lienzo invisible donde main.js dibuja las letras cayendo (efecto Matrix). No poner contenido aquí. -->
   <canvas id="code-bg"></canvas>
 
   <!-- ================= NAVBAR ================= -->
@@ -63,14 +64,20 @@
   </nav>
 
   <!-- ================= HERO ================= -->
-  <section id="hero" class="hero-section">
-    <div class="ambient-glow glow-blue hero-blob-1"></div>
+  <!-- CONTENEDOR PRINCIPAL DEL HERO (PANTALLA DE INICIO) -->
+    <section id="hero" class="hero-section">
+    <!-- Estas capas crean los destellos de luz de colores (azul y naranja) difuminados en el fondo -->
+      <div class="ambient-glow glow-blue hero-blob-1"></div>
     <div class="ambient-glow glow-orange hero-blob-2"></div>
 
-    <div class="container position-relative z-1">
-      <div class="row align-items-center justify-content-between gy-5">
-        <div class="col-lg-6">
-          <div class="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill mb-4"
+    <!-- CONTENEDOR PRINCIPAL DEL CONTENIDO (Centra el contenido y le da márgenes a los lados) -->
+      <div class="container position-relative z-1">
+      <!-- FILA (ROW): Divide el espacio en dos columnas. Una para el texto y otra para las pantallitas -->
+        <div class="row align-items-center justify-content-between gy-5">
+        <!-- COLUMNA IZQUIERDA: Contiene el título, texto y botones -->
+          <div class="col-lg-6">
+          <!-- PÍLDORA CON LUZ TITILANTE ("Agencia Digital & IA") -->
+            <div class="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill mb-4"
             style="border: 1px solid rgba(0,229,255,0.3); background: rgba(0,229,255,0.05);">
             <span class="spinner-grow spinner-grow-sm text-neon-blue" role="status"
               style="width: 8px; height: 8px;"></span>
@@ -78,23 +85,28 @@
               style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase;">Agencia Digital & IA</span>
           </div>
 
-          <h1 class="display-3 font-heading mb-4 text-white">
+          <!-- TITULO PRINCIPAL DEL HERO -->
+            <!-- Puedes editar el texto "Diseñamos el futuro" aquí. span.text-neon-blue cambia el color a cyan -->
+            <h1 class="display-3 font-heading mb-4 text-white">
             Diseñamos el <br />futuro <span class="text-neon-blue">Digital</span> y <span
               class="text-neon-orange">Visual</span>
           </h1>
 
-          <p class="fs-5 text-secondary-vl mb-5" style="max-width: 540px; line-height: 1.6;">
+          <!-- DESCRIPCION DEL HERO -->
+            <p class="fs-5 text-secondary-vl mb-5" style="max-width: 540px; line-height: 1.6;">
             Fusionamos la creatividad del diseño gráfico con el poder del código puro. Creamos experiencias web de alto
             impacto potenciadas por Inteligencia Artificial. Utilizamos las herramientas líderes de diseño (Corel Draw,
             Illustrator, Photoshop) para crear una identidad visual irresistible para tu marca.
           </p>
 
-          <div class="d-flex flex-wrap gap-3 mb-5">
+          <!-- CONTENEDOR DE BOTONES (Cotizar y Portafolio) -->
+            <div class="d-flex flex-wrap gap-3 mb-5">
             <a href="#contacto" class="btn btn-neon-blue">Cotizar Proyecto</a>
             <a href="#portafolio" class="btn btn-neon-orange">Ver Portafolio</a>
           </div>
 
-          <div class="d-flex flex-wrap gap-2">
+          <!-- CONTENEDOR DE ETIQUETAS DE TECNOLOGÍA (Código, IA, Corel) -->
+            <div class="d-flex flex-wrap gap-2">
             <span class="tech-pill"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                 stroke-width="2">
                 <polyline points="16 18 22 12 16 6"></polyline>
@@ -112,8 +124,10 @@
           </div>
         </div>
 
-        <div class="col-lg-6 text-center">
-          <div class="code-window-wrapper">
+        <!-- COLUMNA DERECHA DEL HERO: Contiene las "Pantallitas" de código flotantes 3D -->
+          <div class="col-lg-6 text-center">
+          <!-- CONTENEDOR ANIMADO DE LAS PANTALLITAS -->
+            <div class="code-window-wrapper">
 
             <div class="web-window">
               <div class="window-header">
@@ -277,12 +291,15 @@
         
         <p class="d-block d-md-none text-neon-blue fw-bold mb-3 text-end pe-3" style="font-size: 14px; animation: pulse 2s infinite;">👉 Desliza para ver más</p>
 
+        <!-- CUADRICULA BENTO (BENTO GRID): Distribuye las tarjetas estilo mosaico -->
         <div class="bento-grid">
 
         <a href="#portafolio" class="bento-item span-2 row-span-2 item-bento-web">
           <div class="bento-bg-image" style="background-image: url('img/ecommerce.png');"></div>
-          <div class="bento-overlay"></div>
-          <div class="bento-content">
+          <!-- CAPA OSCURA SEMITRANSPARENTE (Ayuda a que el texto se lea sobre la imagen de fondo) -->
+            <div class="bento-overlay"></div>
+          <!-- CONTENIDO DENTRO DE LA TARJETA (Texto e Icono) -->
+            <div class="bento-content">
             <span class="badge bg-dark border border-secondary mb-3 px-3 py-2 font-heading"
               style="color: var(--vl-neon-blue);">Desarrollo Web</span>
             <h3 class="text-white font-heading">Desarrollo de Páginas Web (Landing Page)</h3>
@@ -294,8 +311,10 @@
 
         <a href="#portafolio" class="bento-item item-bento-design">
           <div class="bento-bg-image" style="background-image: url('img/branding.jpg');"></div>
-          <div class="bento-overlay"></div>
-          <div class="bento-content">
+          <!-- CAPA OSCURA SEMITRANSPARENTE (Ayuda a que el texto se lea sobre la imagen de fondo) -->
+            <div class="bento-overlay"></div>
+          <!-- CONTENIDO DENTRO DE LA TARJETA (Texto e Icono) -->
+            <div class="bento-content">
             <span class="badge bg-dark border border-secondary mb-2 px-2 font-heading"
               style="color: var(--vl-neon-orange);">Identidad Visual</span>
             <h4 class="text-white font-heading">Diseño Institucional</h4>
@@ -307,8 +326,10 @@
 
         <a href="#portafolio" class="bento-item row-span-2 item-bento-print">
           <div class="bento-bg-image" style="background-image: url('img/print_design.png');"></div>
-          <div class="bento-overlay"></div>
-          <div class="bento-content">
+          <!-- CAPA OSCURA SEMITRANSPARENTE (Ayuda a que el texto se lea sobre la imagen de fondo) -->
+            <div class="bento-overlay"></div>
+          <!-- CONTENIDO DENTRO DE LA TARJETA (Texto e Icono) -->
+            <div class="bento-content">
             <span class="badge bg-dark border border-secondary mb-2 px-2 font-heading"
               style="color: var(--vl-neon-blue);">Diseño Gráfico</span>
             <h4 class="text-white font-heading">Diseño para Imprenta</h4>
@@ -320,8 +341,10 @@
 
         <a href="#portafolio" class="bento-item item-bento-maintenance">
           <div class="bento-bg-image" style="background-image: url('img/mantenimiento.jpg');"></div>
-          <div class="bento-overlay"></div>
-          <div class="bento-content">
+          <!-- CAPA OSCURA SEMITRANSPARENTE (Ayuda a que el texto se lea sobre la imagen de fondo) -->
+            <div class="bento-overlay"></div>
+          <!-- CONTENIDO DENTRO DE LA TARJETA (Texto e Icono) -->
+            <div class="bento-content">
             <span class="badge bg-dark border border-secondary mb-2 px-2 font-heading"
               style="color: var(--vl-neon-blue);">Soporte</span>
             <h4 class="text-white font-heading">Mantenimiento Web</h4>
@@ -378,29 +401,38 @@
           </div>
         </div>
 
+        <!-- COLUMNA DERECHA DE CONTACTO: Formulario interactivo -->
         <div class="col-lg-7 col-xl-6">
+          <!-- TARJETA EFECTO VIDRIO (Fondo del formulario) -->
           <div class="card-glass p-3 p-md-4">
 
+            <!-- ENCABEZADO DEL FORMULARIO Y BOTÓN FLOTANTE MÓVIL -->
             <div class="mb-4 text-center">
               <button id="btn-toggle-form" class="btn btn-neon-blue rounded-pill d-block d-md-none">Cotiza tu proyecto</button>
               <h3 class="font-heading m-0 d-none d-md-block" style="color: var(--vl-neon-blue); text-shadow: 0 0 10px rgba(58,134,255,0.4);">Cotiza tu proyecto</h3>
             </div>
 
             <div id="mobile-form-container" class="d-none d-md-block">
-              <form id="formEmpresa" class="form-pane active">
-                <div class="row g-3">
+              <!-- FORMULARIO 1: EMPRESA (Visible por defecto por la clase active) -->
+                <form id="formEmpresa" class="form-pane active">
+                <!-- FILA DEL FORMULARIO (Agrupa campos en cuadrícula) -->
+                  <div class="row g-3">
+                  <!-- COLUMNA MITAD DE ANCHO (Para inputs como Nombre o Teléfono) -->
                   <div class="col-sm-6">
                     <label class="vl-label">Empresa o Proyecto</label>
                     <input type="text" name="empresaNombre" class="vl-input" placeholder="Nombre de tu empresa o proyecto" required />
                   </div>
+                  <!-- COLUMNA MITAD DE ANCHO (Para inputs como Nombre o Teléfono) -->
                   <div class="col-sm-6">
                     <label class="vl-label">Tu Nombre</label>
                     <input type="text" name="empresaRepresentante" class="vl-input" placeholder="Nombre completo" required />
                   </div>
+                  <!-- COLUMNA ANCHO COMPLETO (Para mensajes largos) -->
                   <div class="col-12">
                     <label class="vl-label">Correo Electrónico</label>
                     <input type="email" name="empresaCorreo" class="vl-input" placeholder="correo@ejemplo.com" required />
                   </div>
+                  <!-- COLUMNA ANCHO COMPLETO (Para mensajes largos) -->
                   <div class="col-12">
                     <label class="vl-label">Servicio Requerido</label>
                     <select name="empresaServicio" class="vl-input" required>
@@ -411,6 +443,7 @@
                       <option value="Otro">Otro servicio</option>
                     </select>
                   </div>
+                  <!-- COLUMNA ANCHO COMPLETO (Para mensajes largos) -->
                   <div class="col-12">
                     <textarea name="empresaDetalles" class="vl-input" rows="3" placeholder="Cuéntanos brevemente qué necesitas..."></textarea>
                   </div>

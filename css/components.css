@@ -1,11 +1,18 @@
+/* ==========================================
+   HERO Y SUS ELEMENTOS (COMPONENTES ESPECÍFICOS)
+   ==========================================
+   Aquí le damos el alto al hero y posicionamos las píldoras de tecnología. */
+/* ESTILO PRINCIPAL DEL HERO: Le da padding (espacio interno) arriba para que el navbar no lo tape, y oculta lo que salga del área (overflow: hidden). */
 .hero-section {
   padding: 180px 0 100px;
   position: relative;
   overflow: hidden;
 }
+/* LUZ AMBIENTAL 1: Es la bola de luz azul cyan flotando detrás del texto del Hero */
 .hero-blob-1 { top: -20%; left: -10%; width: 50vw; height: 50vw; }
 .hero-blob-2 { bottom: -10%; right: -10%; width: 45vw; height: 45vw; }
 
+/* PÍLDORA DE TECNOLOGÍA: Son los botones pequeños "Código a medida", "IA", etc. que tienen un borde delgado y poco fondo. */
 .tech-pill {
   display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px;
   background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
@@ -16,6 +23,7 @@
 .vector-logo-nav { height: 32px; }
 .vector-logo-footer { height: 48px; }
 
+/* CAJA DE ICONO AZUL: Las cajas de colores cyan neón que acompañan a los servicios en las tarjetas. */
 .icon-box-blue {
   width: 56px; height: 56px; border-radius: 14px; background: rgba(0,229,255,0.1);
   color: var(--vl-neon-blue); display: flex; align-items: center; justify-content: center;
@@ -35,6 +43,7 @@
 }
 
 /* ─── Hero 3D Windows ─────────────────────────────────────────────── */
+/* CONTENEDOR DE PANTALLITAS: Usa perspectiva en 3D (perspective: 1200px) para que giren en el eje Y. */
 .code-window-wrapper {
   width: 100%;
   display: flex;
@@ -200,7 +209,8 @@
 }
 
 .card-service:hover .icon-box-blue,
-.card-service:active .icon-box-blue {
+.card-service:active /* CAJA DE ICONO AZUL: Las cajas de colores cyan neón que acompañan a los servicios en las tarjetas. */
+.icon-box-blue {
   background: rgba(0,0,0,0.1);
   color: #000;
 }
@@ -283,7 +293,8 @@
 }
 
 @media (max-width: 991px) {
-  .code-window-wrapper {
+  /* CONTENEDOR DE PANTALLITAS: Usa perspectiva en 3D (perspective: 1200px) para que giren en el eje Y. */
+.code-window-wrapper {
     height: 450px;
     margin-top: 40px;
   }
@@ -304,7 +315,8 @@
   }
 }
 @media (max-width: 575px) {
-  .code-window-wrapper {
+  /* CONTENEDOR DE PANTALLITAS: Usa perspectiva en 3D (perspective: 1200px) para que giren en el eje Y. */
+.code-window-wrapper {
     height: 320px;
   }
   .web-window { display: none; }

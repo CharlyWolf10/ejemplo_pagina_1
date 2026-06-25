@@ -1,4 +1,9 @@
 /* ─── VECTORLAB DESIGN AGENCY - NEON THEME ───────────────────────── */
+/* =========================================================
+   :root -> Aquí se definen todas las variables globales. 
+   Usamos --vl- (vectorlab) para que todo el sitio use estos mismos colores.
+   Si cambias un color aquí, cambiará en toda la página.
+   ========================================================= */
 :root {
   /* Dark Theme Base */
   --vl-bg: #0A0A0E;
@@ -20,6 +25,10 @@
   /* Sombra azul rey */
 }
 
+/* =========================================================
+   body -> Configuración de toda la página.
+   Fondo color --vl-bg (#050810) y texto por defecto.
+   ========================================================= */
 body {
   font-family: 'Inter', system-ui, sans-serif;
   background-color: var(--vl-bg);
@@ -48,6 +57,10 @@ h3,
 h4,
 h5,
 h6,
+/* =========================================================
+   .font-heading -> Clase para los títulos (H1, H2, H3).
+   Aplica la fuente "Outfit" para un look moderno.
+   ========================================================= */
 .font-heading {
   font-family: 'Outfit', sans-serif;
   font-weight: 800;
@@ -55,6 +68,10 @@ h6,
 }
 
 /* Custom Text Colors */
+/* =========================================================
+   .text-neon-blue y .text-neon-orange -> Clases de utilidad 
+   para pintar un texto de cyan o naranja brillante.
+   ========================================================= */
 .text-neon-blue {
   color: var(--vl-neon-blue) !important;
   text-shadow: 0 0 10px rgba(0, 229, 255, 0.3);
@@ -70,6 +87,10 @@ h6,
 }
 
 /* Neon Buttons */
+/* =========================================================
+   .btn-neon-blue -> Botón principal azul cyan.
+   Usa linear-gradient de cyan a azul marino.
+   ========================================================= */
 .btn-neon-blue {
   background: transparent;
   color: var(--vl-neon-blue);
@@ -93,6 +114,9 @@ h6,
   transform: translateY(-2px);
 }
 
+/* =========================================================
+   .btn-neon-orange -> Botón alternativo color Naranja/Rojo.
+   ========================================================= */
 .btn-neon-orange {
   background: transparent;
   color: var(--vl-neon-orange);
@@ -117,6 +141,11 @@ h6,
 }
 
 /* Glass Cards */
+/* =========================================================
+   .card-glass -> Similar a bg-glass, pero específicamente para las 
+   tarjetas flotantes o el fondo del formulario.
+   Tiene bordes redondeados (border-radius: 16px) y transición en hover.
+   ========================================================= */
 .card-glass {
   background: var(--vl-bg-elevated);
   border: 1px solid var(--vl-border);
@@ -124,12 +153,20 @@ h6,
   transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
+/* EFECTO HOVER DE LA TARJETA: Al pasar el ratón, sube -5px (transform: translateY) */
 .card-glass:hover {
   transform: translateY(-5px);
   border-color: rgba(255, 255, 255, 0.15);
 }
 
-/* Navbar */
+/* ==========================================
+   5. BARRA DE NAVEGACIÓN (NAVBAR)
+   ==========================================
+   Estilos exclusivos para el menú superior y sus links. */
+/* =========================================================
+   .vl-navbar -> Estilo exclusivo del Navbar (Barra superior).
+   Tiene fondo difuminado (backdrop-filter: blur(16px)).
+   ========================================================= */
 .vl-navbar {
   background: var(--vl-glass);
   backdrop-filter: blur(16px);
@@ -149,7 +186,10 @@ h6,
   text-shadow: 0 0 8px rgba(0, 229, 255, 0.4);
 }
 
-/* Ambient Gradients */
+/* ==========================================
+   6. DESTELLOS DE LUZ AMBIENTAL
+   ==========================================
+   Son las luces borrosas azules y naranjas que se ven detrás de los textos. */
 .ambient-glow {
   position: absolute;
   border-radius: 50%;
@@ -168,6 +208,10 @@ h6,
 }
 
 /* ─── BENTO GRID ─────────────────────────────────────────────── */
+/* =========================================================
+   .bento-grid -> Configura la cuadrícula de mosaicos (Servicios).
+   Usa CSS Grid con 4 columnas base (grid-template-columns: repeat(4, 1fr)).
+   ========================================================= */
 .bento-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -175,6 +219,10 @@ h6,
   grid-auto-rows: minmax(240px, auto);
 }
 
+/* =========================================================
+   .bento-item -> Es CADA tarjeta individual de los servicios.
+   Las tarjetas se acomodan en la cuadrícula.
+   ========================================================= */
 .bento-item {
   position: relative;
   overflow: hidden;
@@ -240,8 +288,16 @@ h6,
   z-index: 2;
 }
 
+/* =========================================================
+   MEDIA QUERIES (TABLETS Y PANTALLAS MEDIANAS)
+   Aquí decimos que en pantallas menores a 991px, el grid se hace de 2 columnas.
+   ========================================================= */
 @media (max-width: 991px) {
-  .bento-grid {
+  /* =========================================================
+   .bento-grid -> Configura la cuadrícula de mosaicos (Servicios).
+   Usa CSS Grid con 4 columnas base (grid-template-columns: repeat(4, 1fr)).
+   ========================================================= */
+.bento-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -252,7 +308,11 @@ h6,
 }
 
 @media (max-width: 575px) {
-  .bento-grid {
+  /* =========================================================
+   .bento-grid -> Configura la cuadrícula de mosaicos (Servicios).
+   Usa CSS Grid con 4 columnas base (grid-template-columns: repeat(4, 1fr)).
+   ========================================================= */
+.bento-grid {
     grid-template-columns: 1fr;
   }
 
@@ -263,6 +323,10 @@ h6,
 }
 
 /* ─── CONTACT FORM ─────────────────────────────────────────────── */
+/* =========================================================
+   .vl-input -> Son las cajas de texto donde escribes tu nombre o correo en el Formulario.
+   Tienen un fondo oscuro y borde del color de la marca.
+   ========================================================= */
 .vl-input {
   width: 100%;
   padding: 14px 16px;
@@ -296,6 +360,9 @@ h6,
   font-family: 'Outfit', sans-serif;
 }
 
+/* =========================================================
+   .tab-btn -> Botones "Empresa" o "Personal" arriba del formulario.
+   ========================================================= */
 .tab-btn {
   padding: 12px 0;
   border: none;
@@ -351,6 +418,11 @@ h6,
 }
 
 /* ─── MOBILE HORIZONTAL SCROLLING ──────────────────────────────── */
+/* =========================================================
+   MEDIA QUERIES MÓVIL (CELULARES)
+   Aquí se oculta el formulario y se programa el botón flotante.
+   También hace que los elementos se puedan arrastrar a los lados (scroll horizontal).
+   ========================================================= */
 @media (max-width: 767px) {
 
   /* Soluciones a Medida Row */
@@ -378,7 +450,11 @@ h6,
   }
 
   /* Bento Grid */
-  .bento-grid {
+  /* =========================================================
+   .bento-grid -> Configura la cuadrícula de mosaicos (Servicios).
+   Usa CSS Grid con 4 columnas base (grid-template-columns: repeat(4, 1fr)).
+   ========================================================= */
+.bento-grid {
     display: flex !important;
     flex-wrap: nowrap !important;
     overflow-x: auto;
@@ -393,7 +469,11 @@ h6,
     display: none;
   }
 
-  .bento-item {
+  /* =========================================================
+   .bento-item -> Es CADA tarjeta individual de los servicios.
+   Las tarjetas se acomodan en la cuadrícula.
+   ========================================================= */
+.bento-item {
     flex: 0 0 85% !important;
     min-width: 85%;
     scroll-snap-align: center;

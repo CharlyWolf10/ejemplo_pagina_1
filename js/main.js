@@ -1,13 +1,22 @@
+// ==========================================
+// VARIABLES GLOBALES PARA LA LLUVIA MATRIX
+// Puedes cambiar las palabras que caen aquí:
+// ==========================================
 const codeSnippets = ['< />', '{ }', 'function()', '=>', '0101', 'const', 'let', 'import', 'npm run', 'Git', 'CSS', 'JS'];
 const particles = [];
 
 document.addEventListener('DOMContentLoaded', () => {
-    // ---- Canvas Background Animation ----
+    // ==========================================
+    // 1. ANIMACIÓN DE FONDO MATRIX (CANVAS)
+    // ==========================================
+    // Toda esta sección se encarga de dibujar la lluvia de código
+    // Busca el <canvas id="code-bg"> y dibuja en él.
     const canvas = document.getElementById('code-bg');
     if (canvas) {
         const ctx = canvas.getContext('2d');
         let width, height;
 
+        // FUNCIÓN PARA REDIMENSIONAR EL CANVAS: Se asegura de que el fondo cubra siempre toda la pantalla al cambiar el tamaño de la ventana.
         function resize() {
             width = canvas.width = window.innerWidth;
             height = canvas.height = window.innerHeight;
@@ -15,6 +24,7 @@ document.addEventListener('DOMContentLoaded', () => {
         window.addEventListener('resize', resize);
         resize();
 
+        // BUCLE FOR: Crea 35 "partículas" (textos de Matrix) y les asigna posición, velocidad y tamaño al azar.
         for (let i = 0; i < 35; i++) {
             particles.push({
                 x: Math.random() * width,
@@ -26,10 +36,12 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         }
 
+        // FUNCIÓN ANIMATE: Es el corazón de la animación Matrix. Se ejecuta 60 veces por segundo.
         function animate() {
             ctx.clearRect(0, 0, width, height);
             ctx.fillStyle = '#00e5ff';
             
+            // RECORRER PARTÍCULAS: Toma cada palabra creada y la dibuja moviéndose hacia arriba.
             particles.forEach(p => {
                 ctx.globalAlpha = p.opacity;
                 ctx.font = `${p.size}px 'Outfit', sans-serif`;
@@ -45,8 +57,15 @@ document.addEventListener('DOMContentLoaded', () => {
         animate();
     }
 
-    // ---- Contact Form Tabs & Logic ----
-    // ---- Mobile Form Toggle Logic ----
+    // ==========================================
+    // 4. LÓGICA DE PESTAÑAS DEL FORMULARIO DE CONTACTO
+    // ==========================================
+    // Se encarga de intercambiar entre el formulario de Empresa y Personal.
+    // ==========================================
+    // 5. BOTÓN FLOTANTE MÓVIL (COTIZA TU PROYECTO)
+    // ==========================================
+    // En celulares, el formulario se oculta y aparece este botón flotante abajo.
+    // Aquí se programa para que al dar clic, el formulario suba.
     const btnToggleForm = document.getElementById('btn-toggle-form');
     const mobileFormContainer = document.getElementById('mobile-form-container');
 
@@ -73,7 +92,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function showSuccessAlert(titleColor) {
-        Swal.fire({
+        // SWEETALERT2: Librería que crea la ventana emergente animada negra y neón.
+            Swal.fire({
             icon: 'success',
             title: `<span style="color:${titleColor}; text-shadow: 0 0 10px ${titleColor}88;">¡Mensaje recibido!</span>`,
             text: 'Nos pondremos en contacto contigo en menos de 24 horas.',
@@ -129,7 +149,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // ---- Servicios Cards Modals ----
     const handleCardClick = (title, text) => {
-        Swal.fire({
+        // SWEETALERT2: Librería que crea la ventana emergente animada negra y neón.
+            Swal.fire({
             title: title,
             html: `
                 <div style="font-size: 1.05rem; line-height: 1.7; text-align: left; margin-top: 15px; color: #e2e8f0;">
